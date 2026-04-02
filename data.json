@@ -1,0 +1,23 @@
+{
+  "aysel_queen": ["murad_dev", "leyla.art", "nurlan_99", "orxan_live", "gunel_blog", "lale_ui"],
+  "murad_dev": ["aysel_queen", "kamal.codes", "emin_js", "elvin_code", "nigar_data"],
+  "leyla.art": ["aysel_queen", "sevda.design", "gunel_blog", "aysu_vlog"],
+  "kamal.codes": ["murad_dev", "ramin_tech", "elvin_code", "zahid_crypto"],
+  "nurlan_99": ["aysel_queen", "tunar_gamer", "fuad_play"],
+  "emin_js": ["murad_dev", "lale_ui", "nigar_data", "samir_ai"],
+  "sevda.design": ["leyla.art", "lale_ui", "gunel_blog"],
+  "ramin_tech": ["kamal.codes", "tunar_gamer", "zahid_crypto", "samir_ai"],
+  "tunar_gamer": ["nurlan_99", "ramin_tech", "fuad_play", "ferid_game"],
+  "lale_ui": ["emin_js", "sevda.design", "aysel_queen"],
+
+  "fuad_play": ["tunar_gamer", "orxan_live", "ferid_game"],
+  "orxan_live": ["fuad_play", "aysel_queen", "aysu_vlog"],
+  "samir_ai": ["nigar_data", "ramin_tech", "ruslan_ml", "emin_js"],
+  "nigar_data": ["samir_ai", "emin_js", "ruslan_ml"],
+  "elvin_code": ["kamal.codes", "murad_dev", "zahid_crypto"],
+  "gunel_blog": ["leyla.art", "sevda.design", "aysu_vlog", "aysel_queen"],
+  "zahid_crypto": ["samir_ai", "ramin_tech", "elvin_code"],
+  "aysu_vlog": ["orxan_live", "gunel_blog", "leyla.art"],
+  "ruslan_ml": ["samir_ai", "nigar_data"],
+  "ferid_game": ["tunar_gamer", "fuad_play"]
+}
